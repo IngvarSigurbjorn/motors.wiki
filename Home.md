@@ -54,6 +54,7 @@ Hver er snúningshraði út ef snúningshraði mótors er 1000 RPM ? = 49 RPM
 
 5.11
 
+línuritið sínir hlutföllin á milli AMPS og Torque og hvernig þau augast
 
 
 
