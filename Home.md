@@ -14,7 +14,7 @@
 
 2.hjá NPD skiptir það ekki máli hvort neikvæði eða já kvæði fara í gegnum hann en með PD skiptir það máli
 
-+3.þétti eykur upphafs mótors stuttlega og gerir motornum kleift að snúast og slökkva hratt á mótor
+3.þétti eykur upphafs mótors stuttlega og gerir motornum kleift að snúast og slökkva hratt á mótor
 
 5.4
 
